@@ -1,0 +1,114 @@
+[
+  {
+    "id": 1,
+    "query": "背双肩包的人",
+    "positives": [
+      1,
+      2,
+      12
+    ],
+    "before": 1,
+    "after": 1
+  },
+  {
+    "id": 4,
+    "query": "戴手环的人",
+    "positives": [
+      17,
+      20
+    ],
+    "before": 1,
+    "after": 1
+  },
+  {
+    "id": 5,
+    "query": "戴手表的人",
+    "positives": [
+      18,
+      21
+    ],
+    "before": 1,
+    "after": 1
+  },
+  {
+    "id": 8,
+    "query": "提着购物袋的人",
+    "positives": [
+      15
+    ],
+    "before": 1,
+    "after": 1
+  },
+  {
+    "id": 9,
+    "query": "拉着行李箱的人",
+    "positives": [
+      6
+    ],
+    "before": 1,
+    "after": 1
+  },
+  {
+    "id": 13,
+    "query": "撑着雨伞的人",
+    "positives": [
+      4
+    ],
+    "before": 1,
+    "after": 1
+  },
+  {
+    "id": 18,
+    "query": "戴头盔的人",
+    "positives": [
+      16
+    ],
+    "before": 2,
+    "after": 2
+  },
+  {
+    "id": 26,
+    "query": "骑自行车的人",
+    "positives": [
+      5
+    ],
+    "before": 1,
+    "after": 1
+  },
+  {
+    "id": 28,
+    "query": "骑电动车的人",
+    "positives": [
+      16
+    ],
+    "before": 2,
+    "after": 2
+  },
+  {
+    "id": 34,
+    "query": "正在遛狗的人",
+    "positives": [
+      14
+    ],
+    "before": 1,
+    "after": 1
+  },
+  {
+    "id": 51,
+    "query": "穿红色外套背黑色双肩包的人",
+    "positives": [
+      1
+    ],
+    "before": 1,
+    "after": 1
+  },
+  {
+    "id": 54,
+    "query": "戴头盔骑电动车的人",
+    "positives": [
+      16
+    ],
+    "before": 2,
+    "after": 1
+  }
+]

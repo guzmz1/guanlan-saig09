@@ -15,3 +15,9 @@
 !/程序/training/
 !/程序/training/train.py
 !/程序/training/labels.json
+!/TRAINING.md
+!/程序/models/prompt_ranker.npz
+!/程序/models/checksums.json
+!/程序/models/SOURCES.md
+!/程序/training/metrics.json
+!/程序/training/verify.py

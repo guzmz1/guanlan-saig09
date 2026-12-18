@@ -1,0 +1,26 @@
+{
+  "cn.bin": {
+    "bytes": 755560569,
+    "sha256": "7198e28a6741c77c78df6ada4f4071aedb3ee3c57425f5fff0cf8603bc04a14d"
+  },
+  "vocab.txt": {
+    "bytes": 109540,
+    "sha256": "45bbac6b341c319adc98a532532882e91a9cefc0329aa57bac9ae761c27b291c"
+  },
+  "yolox_tiny.onnx": {
+    "bytes": 20219662,
+    "sha256": "427cc366d34e27ff7a03e2899b5e3671425c262ea2291f88bb942bc1cc70b0f7"
+  },
+  "ocr-det.onnx": {
+    "bytes": 4745517,
+    "sha256": "d2a7720d45a54257208b1e13e36a8479894cb74155a5efe29462512d42f49da9"
+  },
+  "ocr.onnx": {
+    "bytes": 10857958,
+    "sha256": "48fc40f24f6d2a207a2b1091d3437eb3cc3eb6b676dc3ef9c37384005483683b"
+  },
+  "prompt_ranker.npz": {
+    "bytes": 35458,
+    "sha256": "711b45569aa9a13b69cb5ce085359f0babe43e34e9203bcd1b2e12e9e3c770de"
+  }
+}
