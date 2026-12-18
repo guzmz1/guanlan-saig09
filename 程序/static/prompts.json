@@ -1,0 +1,468 @@
+[
+  {
+    "id": 1,
+    "category": "随身物品",
+    "text": "背双肩包的人",
+    "aliases": [
+      "背包的人",
+      "背着双肩包的人",
+      "背书包的人",
+      "双肩背包"
+    ],
+    "samples": 7
+  },
+  {
+    "id": 2,
+    "category": "随身物品",
+    "text": "背单肩包的人",
+    "aliases": [],
+    "samples": 0
+  },
+  {
+    "id": 3,
+    "category": "随身物品",
+    "text": "斜挎包的人",
+    "aliases": [],
+    "samples": 0
+  },
+  {
+    "id": 4,
+    "category": "随身物品",
+    "text": "戴手环的人",
+    "aliases": [
+      "带手环的人",
+      "佩戴手环的人",
+      "戴着手环的人",
+      "手环",
+      "戴运动手环的人"
+    ],
+    "samples": 6
+  },
+  {
+    "id": 5,
+    "category": "随身物品",
+    "text": "戴手表的人",
+    "aliases": [
+      "带手表的人",
+      "戴表的人",
+      "手表"
+    ],
+    "samples": 6
+  },
+  {
+    "id": 6,
+    "category": "随身物品",
+    "text": "戴耳机的人",
+    "aliases": [],
+    "samples": 0
+  },
+  {
+    "id": 7,
+    "category": "随身物品",
+    "text": "手里拿着手机的人",
+    "aliases": [
+      "拿着手机的人"
+    ],
+    "samples": 2
+  },
+  {
+    "id": 8,
+    "category": "随身物品",
+    "text": "提着购物袋的人",
+    "aliases": [
+      "拎着购物袋的人"
+    ],
+    "samples": 2
+  },
+  {
+    "id": 9,
+    "category": "随身物品",
+    "text": "拉着行李箱的人",
+    "aliases": [
+      "拉箱子的",
+      "拉行李箱的人"
+    ],
+    "samples": 3
+  },
+  {
+    "id": 10,
+    "category": "随身物品",
+    "text": "手里拿着水杯的人",
+    "aliases": [],
+    "samples": 0
+  },
+  {
+    "id": 11,
+    "category": "随身物品",
+    "text": "抱着纸箱的人",
+    "aliases": [],
+    "samples": 0
+  },
+  {
+    "id": 12,
+    "category": "随身物品",
+    "text": "手里拿着雨伞但没有撑开的人",
+    "aliases": [],
+    "samples": 0
+  },
+  {
+    "id": 13,
+    "category": "随身物品",
+    "text": "撑着雨伞的人",
+    "aliases": [
+      "打伞的人",
+      "撑伞的人"
+    ],
+    "samples": 4
+  },
+  {
+    "id": 14,
+    "category": "随身物品",
+    "text": "背着吉他包的人",
+    "aliases": [],
+    "samples": 0
+  },
+  {
+    "id": 15,
+    "category": "随身物品",
+    "text": "拿着一束花的人",
+    "aliases": [],
+    "samples": 0
+  },
+  {
+    "id": 16,
+    "category": "穿着与配饰",
+    "text": "戴帽子的人",
+    "aliases": [
+      "戴着帽子的行人",
+      "戴帽子",
+      "带帽子的人"
+    ],
+    "samples": 8
+  },
+  {
+    "id": 17,
+    "category": "穿着与配饰",
+    "text": "戴鸭舌帽的人",
+    "aliases": [
+      "戴棒球帽的人"
+    ],
+    "samples": 4
+  },
+  {
+    "id": 18,
+    "category": "穿着与配饰",
+    "text": "戴头盔的人",
+    "aliases": [
+      "戴着头盔的人"
+    ],
+    "samples": 3
+  },
+  {
+    "id": 19,
+    "category": "穿着与配饰",
+    "text": "戴口罩的人",
+    "aliases": [],
+    "samples": 0
+  },
+  {
+    "id": 20,
+    "category": "穿着与配饰",
+    "text": "戴眼镜的人",
+    "aliases": [],
+    "samples": 0
+  },
+  {
+    "id": 21,
+    "category": "穿着与配饰",
+    "text": "穿反光背心的人",
+    "aliases": [],
+    "samples": 0
+  },
+  {
+    "id": 22,
+    "category": "穿着与配饰",
+    "text": "穿连帽卫衣的人",
+    "aliases": [],
+    "samples": 0
+  },
+  {
+    "id": 23,
+    "category": "穿着与配饰",
+    "text": "穿拖鞋的人",
+    "aliases": [],
+    "samples": 0
+  },
+  {
+    "id": 24,
+    "category": "穿着与配饰",
+    "text": "穿长裙的人",
+    "aliases": [],
+    "samples": 2
+  },
+  {
+    "id": 25,
+    "category": "穿着与配饰",
+    "text": "戴手套的人",
+    "aliases": [],
+    "samples": 0
+  },
+  {
+    "id": 26,
+    "category": "行为动作",
+    "text": "骑自行车的人",
+    "aliases": [
+      "骑单车的人",
+      "骑着自行车的人"
+    ],
+    "samples": 2
+  },
+  {
+    "id": 27,
+    "category": "行为动作",
+    "text": "推着自行车的人",
+    "aliases": [],
+    "samples": 0
+  },
+  {
+    "id": 28,
+    "category": "行为动作",
+    "text": "骑电动车的人",
+    "aliases": [],
+    "samples": 3
+  },
+  {
+    "id": 29,
+    "category": "行为动作",
+    "text": "低头玩手机的人",
+    "aliases": [
+      "低头看手机的人"
+    ],
+    "samples": 2
+  },
+  {
+    "id": 30,
+    "category": "行为动作",
+    "text": "正在打电话的人",
+    "aliases": [],
+    "samples": 0
+  },
+  {
+    "id": 31,
+    "category": "行为动作",
+    "text": "正在跑步的人",
+    "aliases": [],
+    "samples": 0
+  },
+  {
+    "id": 32,
+    "category": "行为动作",
+    "text": "蹲在地上的人",
+    "aliases": [],
+    "samples": 0
+  },
+  {
+    "id": 33,
+    "category": "行为动作",
+    "text": "坐在路边的人",
+    "aliases": [],
+    "samples": 0
+  },
+  {
+    "id": 34,
+    "category": "行为动作",
+    "text": "正在遛狗的人",
+    "aliases": [
+      "遛狗的人",
+      "牵狗的人"
+    ],
+    "samples": 3
+  },
+  {
+    "id": 35,
+    "category": "行为动作",
+    "text": "推着婴儿车的人",
+    "aliases": [],
+    "samples": 0
+  },
+  {
+    "id": 36,
+    "category": "行为动作",
+    "text": "正在搬运物品的人",
+    "aliases": [],
+    "samples": 0
+  },
+  {
+    "id": 37,
+    "category": "行为动作",
+    "text": "两个人并排行走",
+    "aliases": [],
+    "samples": 0
+  },
+  {
+    "id": 38,
+    "category": "行为动作",
+    "text": "两个人面对面交谈",
+    "aliases": [],
+    "samples": 0
+  },
+  {
+    "id": 39,
+    "category": "行为动作",
+    "text": "正在过斑马线的人",
+    "aliases": [],
+    "samples": 0
+  },
+  {
+    "id": 40,
+    "category": "行为动作",
+    "text": "弯腰捡东西的人",
+    "aliases": [],
+    "samples": 0
+  },
+  {
+    "id": 41,
+    "category": "车辆与职业外观",
+    "text": "外卖骑手",
+    "aliases": [
+      "外卖员",
+      "送餐员"
+    ],
+    "samples": 0
+  },
+  {
+    "id": 42,
+    "category": "车辆与职业外观",
+    "text": "快递员",
+    "aliases": [],
+    "samples": 0
+  },
+  {
+    "id": 43,
+    "category": "车辆与职业外观",
+    "text": "穿反光服扫地的人",
+    "aliases": [],
+    "samples": 0
+  },
+  {
+    "id": 44,
+    "category": "车辆与职业外观",
+    "text": "戴安全帽的施工人员",
+    "aliases": [],
+    "samples": 0
+  },
+  {
+    "id": 45,
+    "category": "车辆与职业外观",
+    "text": "装有外卖箱的电动车",
+    "aliases": [],
+    "samples": 0
+  },
+  {
+    "id": 46,
+    "category": "车辆与职业外观",
+    "text": "停放在路边的自行车",
+    "aliases": [],
+    "samples": 0
+  },
+  {
+    "id": 47,
+    "category": "车辆与职业外观",
+    "text": "白色面包车",
+    "aliases": [],
+    "samples": 0
+  },
+  {
+    "id": 48,
+    "category": "车辆与职业外观",
+    "text": "黑色轿车",
+    "aliases": [],
+    "samples": 0
+  },
+  {
+    "id": 49,
+    "category": "车辆与职业外观",
+    "text": "车门打开的汽车",
+    "aliases": [],
+    "samples": 0
+  },
+  {
+    "id": 50,
+    "category": "车辆与职业外观",
+    "text": "两个人同乘一辆电动车",
+    "aliases": [],
+    "samples": 0
+  },
+  {
+    "id": 51,
+    "category": "复杂组合",
+    "text": "穿红色外套背黑色双肩包的人",
+    "aliases": [
+      "穿红外套背黑色双肩包的人"
+    ],
+    "samples": 2
+  },
+  {
+    "id": 52,
+    "category": "复杂组合",
+    "text": "戴白色帽子穿黑色短袖的人",
+    "aliases": [],
+    "samples": 0
+  },
+  {
+    "id": 53,
+    "category": "复杂组合",
+    "text": "一边走路一边看手机的人",
+    "aliases": [],
+    "samples": 0
+  },
+  {
+    "id": 54,
+    "category": "复杂组合",
+    "text": "戴头盔骑电动车的人",
+    "aliases": [],
+    "samples": 3
+  },
+  {
+    "id": 55,
+    "category": "复杂组合",
+    "text": "背着书包骑自行车的人",
+    "aliases": [],
+    "samples": 0
+  },
+  {
+    "id": 56,
+    "category": "复杂组合",
+    "text": "左手提购物袋右手拿手机的人",
+    "aliases": [],
+    "samples": 0
+  },
+  {
+    "id": 57,
+    "category": "复杂组合",
+    "text": "穿黑色衣服拉着红色行李箱的人",
+    "aliases": [],
+    "samples": 0
+  },
+  {
+    "id": 58,
+    "category": "复杂组合",
+    "text": "下午三点以后出现的外卖骑手",
+    "aliases": [],
+    "samples": 0
+  },
+  {
+    "id": 59,
+    "category": "复杂组合",
+    "text": "上午九点到十一点撑伞的人",
+    "aliases": [],
+    "samples": 0
+  },
+  {
+    "id": 60,
+    "category": "复杂组合",
+    "text": "2号摄像头拍到的戴帽子背包的人",
+    "aliases": [],
+    "samples": 0
+  }
+]

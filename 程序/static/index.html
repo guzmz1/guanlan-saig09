@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>观澜 · 固定机位版 · 离线图像检索</title><link rel="stylesheet" href="/static/style.css"><script defer src="/static/ui.js"></script></head>
+<body>
+<aside>
+<div class="brand"><svg width="38" height="38" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3"><path d="M4 16V9a5 5 0 0 1 5-5h7m8 0h7a5 5 0 0 1 5 5v7m0 8v7a5 5 0 0 1-5 5h-7m-8 0H9a5 5 0 0 1-5-5v-7"/><circle cx="20" cy="20" r="9"/><circle cx="20" cy="20" r="2.5" fill="currentColor" stroke="none"/></svg><div>观澜<small>GUANLAN  3.1</small></div></div>
+<div class="sidegroup"><h4>图像库</h4>
+<button id="demo" data-i="layers">演示图库<b id="dcount">0</b></button>
+<button id="local" data-i="folder">现场图库<b id="lcount">0</b></button></div>
+<div class="sidegroup cameras"><h4>摄像头</h4><div id="cameras"></div></div>
+<div class="autobox"><h4>自动入库</h4><button id="watch" data-i="folder">打开收图文件夹</button><small id="queue">等待新图片</small></div>
+<div class="status"><div><i></i><span id="state">正在连接</span></div><small id="gpu">Chinese-CLIP · ViT-B/16</small></div>
+</aside>
+<main>
+<header><div><h1>图像检索</h1><span id="note">现场图库 · 仅存储在本机</span></div>
+<button id="help" class="plain" data-i="help">使用说明</button><button class="primary" id="import" data-i="upload">导入图片</button></header>
+<section class="panel">
+<form id="form"><div class="search"><span data-i="search"></span><input id="q" autocomplete="off" maxlength="160" placeholder="描述画面，例如「下午三点后穿红外套、背黑色双肩包的人」"><button type="button" class="plain" id="clear" title="清空描述" data-i="x"></button><button class="primary" type="submit" id="go">检索</button></div>
+<div id="examples"><span>试一试</span><button type="button">外卖员</button><button type="button">戴帽子的人</button><button type="button">背双肩包的人</button><button type="button">戴手环的人</button><button type="button">撑蓝色雨伞的行人</button><button type="button">骑自行车的人</button><button type="button" id="openBank">全部 60 条 ›</button></div>
+<div class="filters"><label>日期<input type="date" id="day"></label><label>时间段<input type="time" id="start"></label><span>至</span><input type="time" id="end" aria-label="结束时间"><label>复核<select id="review"><option value="">全部状态</option><option value="0">待复核</option><option value="1">保留</option><option value="2">排除</option></select></label><label class="fixed"><input id="fixed" type="checkbox" checked>固定机位辅助</label><label class="fixed" title="只对已训练的检索词生效"><input id="adapt" type="checkbox" checked>训练加权</label><button type="button" id="reset" class="plain" data-i="reset">重置</button></div></form>
+</section>
+<div id="tags" hidden></div>
+<div class="toolbar"><h2 id="result">全部图片</h2><span id="stats"></span><div class="actions"><button id="select" class="plain">全选</button><button id="remove" hidden>移除</button><button id="export" data-i="download">导出图片</button></div></div>
+<div id="grid"></div><div id="pages" hidden><button id="backPage">上一页</button><span id="pageNo"></span><button id="more">下一页</button></div>
+<footer data-i="shield">结果仅供人工复核，不做身份比对或自动处置。图片仅在本机处理。</footer>
+</main>
+<dialog id="upload"><div class="dialogtop"><h2>导入现场图库</h2><button class="plain close" data-i="x" aria-label="关闭"></button></div>
+<label id="drop"><span data-i="upload"></span><strong id="chosen">点击选择或拖放多张图片</strong><small>JPG / PNG / WebP / BMP · 每张不超过 32 MB、3600 万像素</small><input type="file" id="files" accept=".jpg,.jpeg,.webp,.png,.bmp" multiple hidden></label>
+<div class="pairs"><label>摄像头<input id="icam" maxlength="32" placeholder="自动识别或 CAM-01"></label><label>统一拍摄时间（可选）<input type="datetime-local" step="1" id="itime"></label></div>
+<div id="preview" hidden></div><p>留空时优先读取文件名（如 CAM-02_20261218_151200.jpg），再读取 EXIF，缺失时尝试识别画面上下方的日期和机位。13 位时间戳按北京时间解析，文件名时间仅供核对。同一机位的整批图片可以统一填写机位，时间建议留空。时间未知的图片不参与时段筛选，可在大图中补填。</p>
+<p class="warn">仅导入授权公开图片、合成图片或经本人同意的自拍素材。禁止真实监控图片。程序在本机保存去除 EXIF 的 JPEG 副本。</p>
+<progress id="progress" hidden></progress><div class="bottom"><span id="progressText"></span><button id="send" class="primary">开始导入</button></div></dialog>
+<dialog id="detail"><div class="dialogtop"><h2 id="title">图片复核</h2><button class="plain close" data-i="x" aria-label="关闭"></button></div>
+<div class="stage"><button id="prev" title="上一张">‹</button><div id="frame"><img id="big" alt="图片大图"><div id="roi" hidden></div><div id="delta" hidden></div></div><button id="next" title="下一张">›</button></div>
+<div id="vision"><span id="roiInfo"></span><button id="toggleBox" class="plain">隐藏标框</button></div><div class="pairs"><label>摄像头<input id="ecam" maxlength="32"></label><label id="elabel">拍摄时间<input type="datetime-local" id="etime" step="1"></label></div>
+<div class="bottom"><select id="verdict"><option value="0">待复核</option><option value="1">保留</option><option value="2">排除</option></select><button id="single" data-i="download">导出此图</button><button id="save" class="primary">保存复核</button></div></dialog>
+<dialog id="bank" aria-labelledby="bankTitle">
+<div class="dialogtop"><h2 id="bankTitle">检索词库</h2><button class="plain close" data-i="x" aria-label="关闭词库"></button></div>
+<div class="bankSearch"><input id="word" type="search" autocomplete="off" placeholder="搜关键词或编号，如 背包、手环、04" aria-label="搜索检索词"><span id="wordCount"></span></div>
+<div id="groups" aria-label="词库分类"></div>
+<div id="suggestions"></div>
+<div class="bankfoot"><strong>点击词条立即检索</strong> · 保留当前图库和筛选条件。「已训练」表示有独立权重。组合词拆出时间和机位后也可复用对应权重。手环和手表只用近景训练，远景需放大核对。</div></dialog>
+<dialog id="guide"><div class="dialogtop"><h2>一分钟上手</h2><a href="/static/backend.html">后台运行状态</a><button class="plain close" data-i="x" aria-label="关闭"></button></div>
+<h3>01　导入与切换图库</h3><p>选「导入图片」后批量选图，自动切换到现场图库。摄像头可以分批填写。两套图库互相独立。也可点左侧「打开收图文件夹」，直接把新图复制到该文件夹顶层，等待文件稳定后自动进入现场图库。移除图库记录不会删除文件夹内的文件。</p>
+<h3>词库和训练加权</h3><p>点「全部 60 条」可以按类别、关键词或编号选词。安装可选排序权重后，「训练加权」仅对 17 个词及其部分同义说法生效。点击复选框可对比开启前后的排名。收录检索词不代表当前图库一定有匹配图片。</p><h3>02　用中文查图</h3><p>例如「下午三点后穿红外套背黑包的人」「上午9点到11点骑自行车的人」。点左侧摄像头可限定范围。手动时间、摄像头优先于文字条件。跨午夜时段可设置为 22:00 至 06:00。</p>
+<h3>固定机位辅助</h3><p>同一机位至少 3 张背景相近的图片才会启用。系统对前 20 张候选查找同一图库内的同机位参考图，橙色虚线提示变化区域，绿色框提示检索区域。背景变化不等于目标移动。取消勾选可对照常规排序。</p><h3>03　看前五张、人工复核</h3><p>序号代表相似度排序，不表示命中概率。即使没有符合的图片，仍会列出相似候选。点图放大，用左右键翻页，可修正时间、摄像头与复核状态。绿色框仅表示参与匹配的区域，不代表已确认目标。</p>
+<h3>04　导出与清理</h3><p>勾选图片后导出 ZIP 和 CSV。每页 50 张，未勾选时导出本页。切换页码或条件会清空勾选。现场库勾选后可移除本地副本，不影响原文件。</p>
+</dialog>
+<div id="toast" hidden></div></body></html>
+

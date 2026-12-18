@@ -1,0 +1,17 @@
+*
+!/.gitignore
+!/README.md
+!/launcher.py
+!/程序/
+!/程序/*.py
+!/程序/requirements.txt
+!/程序/models/
+!/程序/models/LICENSE*
+!/程序/static/
+!/程序/static/*.html
+!/程序/static/*.css
+!/程序/static/*.js
+!/程序/static/prompts.json
+!/程序/training/
+!/程序/training/train.py
+!/程序/training/labels.json
