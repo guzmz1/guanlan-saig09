@@ -131,3 +131,11 @@ progress{width:100%;accent-color:var(--green)}
 .bankfoot strong{color:#087d70}
 @media(max-width:760px){#suggestions{grid-template-columns:1fr 1fr}#bank{padding:14px}#groups button{padding:0 8px}}
 @media(max-width:520px){#suggestions{grid-template-columns:1fr}}
+html[data-theme="dark"] body{background:#091421;color:#e6f1fa}
+html[data-theme="dark"] .panel,html[data-theme="dark"] article,html[data-theme="dark"] dialog{background:#102133;border-color:#263e54;color:#e6f1fa}
+html[data-theme="dark"] button:not(.primary),html[data-theme="dark"] select,html[data-theme="dark"] input:not([type=checkbox]){background:#162b40;border-color:#2d4760;color:#e6f1fa}
+html[data-theme="dark"] .plain{background:transparent;border-color:transparent;color:#9eb7cb}
+html[data-theme="dark"] header span,html[data-theme="dark"] #stats,html[data-theme="dark"] .filters,html[data-theme="dark"] #examples,html[data-theme="dark"] footer,html[data-theme="dark"] p{color:#9eb7cb}
+html[data-theme="dark"] #examples button{background:#193148;color:#c3d9ea}
+html[data-theme="dark"] .search{border-color:#2da898;background:#0d1c2b}
+html[data-theme="dark"] #q{background:transparent;color:#f1f7fc}

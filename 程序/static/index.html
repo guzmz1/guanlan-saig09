@@ -12,7 +12,8 @@
 </aside>
 <main>
 <header><div><h1>图像检索</h1><span id="note">现场图库 · 仅存储在本机</span></div>
-<button id="help" class="plain" data-i="help">使用说明</button><button class="primary" id="import" data-i="upload">导入图片</button></header>
+<button id="themeToggle" type="button" class="plain" title="切换明暗主题">☾ 深色</button><button id="help" class="plain" data-i="help">使用说明</button><button class="primary" id="import" data-i="upload">导入图片</button></header>
+<script>(function(){const apply=t=>{document.documentElement.dataset.theme=t;const b=document.getElementById('themeToggle');if(b)b.textContent=t==='dark'?'☀ 浅色':'☾ 深色'};apply(localStorage.getItem('gl09_theme')||'light');document.getElementById('themeToggle').addEventListener('click',()=>{const n=document.documentElement.dataset.theme==='dark'?'light':'dark';localStorage.setItem('gl09_theme',n);apply(n)})})();</script>
 <section class="panel">
 <form id="form"><div class="search"><span data-i="search"></span><input id="q" autocomplete="off" maxlength="160" placeholder="描述画面，例如「下午三点后穿红外套、背黑色双肩包的人」"><button type="button" class="plain" id="clear" title="清空描述" data-i="x"></button><button class="primary" type="submit" id="go">检索</button></div>
 <div id="examples"><span>试一试</span><button type="button">外卖员</button><button type="button">戴帽子的人</button><button type="button">背双肩包的人</button><button type="button">戴手环的人</button><button type="button">撑蓝色雨伞的行人</button><button type="button">骑自行车的人</button><button type="button" id="openBank">全部 60 条 ›</button></div>
