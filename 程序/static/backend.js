@@ -34,3 +34,5 @@ async function update(){
   }finally{el('refresh').disabled=false}
 }
 el('refresh').onclick=update;update();setInterval(update,10000);
+
+;(function(){const apply=t=>{document.documentElement.dataset.theme=t;const b=document.getElementById('themeToggle');if(b)b.textContent=t==='dark'?'☀ 浅色':'☾ 深色'};apply(localStorage.getItem('gl09_theme')||'light');const b=document.getElementById('themeToggle');if(b)b.addEventListener('click',()=>{const n=document.documentElement.dataset.theme==='dark'?'light':'dark';localStorage.setItem('gl09_theme',n);apply(n)});})();
